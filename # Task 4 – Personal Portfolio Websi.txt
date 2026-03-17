@@ -1,0 +1,50 @@
+# Task 4 – Personal Portfolio Website
+
+## Internship
+This project is part of my **45 Days Web Development Internship** at ApexPlanet Software Pvt. Ltd.
+
+## Project Description
+In this task, I developed a **Personal Portfolio Website** using HTML, CSS, and JavaScript.  
+The portfolio showcases my profile, skills, and projects completed during the internship.
+
+## Features
+- Multi-section webpage (About, Projects, Contact)
+- Clean and simple user interface
+- Navigation bar for easy access to sections
+- Responsive layout
+- Organized project display
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
+
+## Project Structure
+
+## How to Run the Project
+1. Download or clone the repository.
+2. Open the project folder.
+3. Open `index.html` in any web browser.
+
+## Output
+The website includes:
+- **About Section** – Information about me
+- **Projects Section** – List of completed tasks/projects
+- **Contact Section** – Basic contact details
+
+## Learning Outcomes
+Through this task, I learned:
+- How to build a complete website structure
+- How to organize multiple sections in a webpage
+- How to style a website using CSS
+- Basic project structuring in web development
+
+## Future Improvements
+- Add project links with live demos
+- Improve UI/UX design
+- Make fully responsive for all devices
+- Add animations and interactivity
+
+## Author
+**Bharath**  
+B.Tech – Cyber Security Student
